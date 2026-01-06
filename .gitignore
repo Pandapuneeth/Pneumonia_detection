@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+myenv/
+venv/
+.env/
+
+# Model files
+model/*.pth
+model/*.h5
+
+# Dataset (DO NOT PUSH DATASET)
+dataset/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
